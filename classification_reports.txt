@@ -1,0 +1,20 @@
+========== BERT CLASSIFICATION REPORT ==========
+              precision    recall  f1-score   support
+
+        REAL       1.00      0.23      0.38      3179
+        FAKE       0.52      1.00      0.68      2619
+
+    accuracy                           0.58      5798
+   macro avg       0.76      0.62      0.53      5798
+weighted avg       0.78      0.58      0.52      5798
+
+
+========== LOGISTIC REGRESSION REPORT ==========
+              precision    recall  f1-score   support
+
+        REAL       0.98      0.99      0.99      3179
+        FAKE       0.99      0.97      0.98      2619
+
+    accuracy                           0.98      5798
+   macro avg       0.99      0.98      0.98      5798
+weighted avg       0.99      0.98      0.98      5798
